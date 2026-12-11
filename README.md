@@ -27,6 +27,23 @@
 
 ---
 
+## 📸 실행 화면
+
+<p align="center">
+  <img width="300" alt="로그인 화면" src="https://github.com/user-attachments/assets/0fc97795-44f1-4b7e-ab86-f6dc4effea09" />
+</p>
+
+<p align="center">
+  <img width="800" alt="지역별 관광지 조회" src="https://github.com/user-attachments/assets/293af14d-450c-48bb-85db-994b10f0b64f" />
+</p>
+
+<p align="center">
+  <img width="800" alt="내 여행지 보관함" src="https://github.com/user-attachments/assets/2d870d70-59f3-4a1f-bf76-c1171296ed9b" />
+</p>
+
+
+---
+
 ## 🛠️ 기술 스택
 
 - **Frontend:** Flutter (Web), Dart
